@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:50:43.039Z",
+  "updated": "2026-11-29T07:58:16.585Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -956,9 +956,9 @@
       ],
       "verification": "portwatch",
       "stats": {
-        "stars": 7512,
-        "forks": 2439,
-        "openIssues": 1206,
+        "stars": 7522,
+        "forks": 2446,
+        "openIssues": 1207,
         "createdAt": "2026-11-25T23:35:29Z",
         "pushedAt": "2026-11-29T04:21:20Z",
         "archived": false,
@@ -1072,7 +1072,7 @@
       "verification": "portwatch",
       "stats": {
         "stars": 1602,
-        "forks": 229,
+        "forks": 230,
         "openIssues": 201,
         "createdAt": "2026-11-25T12:14:33Z",
         "pushedAt": "2026-11-27T19:44:12Z",
@@ -1617,8 +1617,8 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 14219,
-        "forks": 2547,
+        "stars": 14220,
+        "forks": 2548,
         "openIssues": 2410,
         "createdAt": "2026-11-23T21:47:25Z",
         "pushedAt": "2026-11-25T23:27:48Z",
@@ -1737,7 +1737,7 @@
         "forks": 1234,
         "openIssues": 2048,
         "createdAt": "2026-11-20T20:03:21Z",
-        "pushedAt": "2026-11-29T07:47:51Z",
+        "pushedAt": "2026-11-29T07:58:11Z",
         "commits7d": 100,
         "archived": false,
         "missing": false,
@@ -1847,7 +1847,7 @@
       "stats": {
         "stars": 406,
         "forks": 57,
-        "openIssues": 43,
+        "openIssues": 45,
         "createdAt": "2026-11-21T12:07:28Z",
         "pushedAt": "2026-11-29T02:02:45Z",
         "commits7d": 100,
@@ -2146,7 +2146,7 @@
       "stats": {
         "stars": 2063,
         "forks": 249,
-        "openIssues": 274,
+        "openIssues": 275,
         "createdAt": "2026-11-20T17:43:52Z",
         "pushedAt": "2026-11-29T07:39:14Z",
         "commits7d": 100,
@@ -3024,7 +3024,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-21T04:47:46Z",
         "pushedAt": "2026-11-25T09:45:19Z",
-        "commits7d": 100,
+        "commits7d": 99,
         "archived": false,
         "missing": false,
         "mentions7d": 1
@@ -3341,7 +3341,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 134,
-        "pushedAt": "2026-11-29T07:43:04Z"
+        "pushedAt": "2026-11-29T07:55:37Z"
       }
     },
     {
@@ -3410,7 +3410,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 888,
+        "stars": 889,
         "pushedAt": "2026-11-29T03:35:03Z"
       }
     },
@@ -8815,6 +8815,13 @@
       "pushedAt": "2026-11-28T00:20:20Z"
     },
     {
+      "repo": "Gomes40044/GTA6-pc-port",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-11-29",
+      "pushedAt": "2026-11-29T07:58:33Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -9081,7 +9088,7 @@
     {
       "date": "2026-11-29",
       "kind": "new",
-      "text": "Scout spotted gustavsi/X2Linux (possible effort, substance 78)."
+      "text": "Scout spotted gustavsi/X2Linux (possible effort, substance 84)."
     },
     {
       "date": "2026-11-29",
@@ -9337,9 +9344,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-11-29T07:50:43.039Z",
-    "lastSummary": "29 refreshed, 0 READMEs changed, 89 new candidates, 0 flagged, 1 errors.",
-    "lastDmcaCheck": "2026-11-29T07:50:43.039Z",
+    "lastRun": "2026-11-29T07:58:16.585Z",
+    "lastSummary": "29 refreshed, 0 READMEs changed, 89 new candidates, 0 flagged, 5 errors.",
+    "lastDmcaCheck": "2026-11-29T07:58:16.585Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
